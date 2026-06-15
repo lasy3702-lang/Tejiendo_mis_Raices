@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tejiendo Mis Raíces</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f7f2eb;
+color:#4e342e;
+}
+
+/* Marca de agua */
+body::before{
+content:"";
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:700px;
+height:700px;
+background:url("Pagina3/logo.jpg") center no-repeat;
+background-size:contain;
+opacity:0.05;
+z-index:-1;
+}
+
+/* Encabezado */
+header{
+min-height:100vh;
+background:linear-gradient(135deg,#5D4037,#8D6E63,#D4A373,#C96F4A);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:30px;
+}
+
+.logo{
+width:250px;
+background:white;
+border-radius:50%;
+padding:10px;
+margin-bottom:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+header h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.eslogan{
+font-size:1.5rem;
+font-style:italic;
+background:rgba(255,255,255,.2);
+padding:15px 25px;
+border-radius:40px;
+}
+
+/* Menu */
+nav{
+background:#4E342E;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+list-style:none;
+}
+
+nav li{
+margin:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+padding:12px 20px;
+border-radius:25px;
+transition:.3s;
+}
+
+nav a:hover{
+background:#D4A373;
+color:#4E342E;
+}
+
+/* Secciones */
+section{
+width:95%;
+max-width:1400px;
+margin:40px auto;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+h2{
+margin-bottom:20px;
+color:#5D4037;
+border-bottom:4px solid #D4A373;
+padding-bottom:10px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+align-items:center;
+}
+
+.grid img{
+width:100%;
+border-radius:15px;
+}
+
+/* Pasos */
+.paso{
+display:flex;
+margin-bottom:20px;
+}
+
+.numero{
+width:50px;
+height:50px;
+background:#C96F4A;
+color:white;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-weight:bold;
+margin-right:15px;
+}
+
+/* Galería */
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.tarjeta{
+overflow:hidden;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.tarjeta img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.tarjeta p{
+background:#5D4037;
+color:white;
+padding:10px;
+text-align:center;
+}
+form-contacto {
+            display: grid;
+            gap: 1rem;
+        }
+        
+        .form-contacto label {
+            font-weight: bold;
+            color: #5d4037;
+        }
+        
+        .form-contacto input,
+        .form-contacto textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #d7ccc8;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+        
+        .form-contacto input:focus,
+        .form-contacto textarea:focus {
+            outline: none;
+            border-color: #8d6e63;
+        }
+        
+/* Footer */
+footer{
+background:#3E2723;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+@media(max-width:768px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+header h1{
+font-size:2.5rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="logo1.jpg" class="logo" alt="Logo">
+
+<h1>TEJIENDO MIS RAÍCES</h1>
+
+<p class="eslogan">
+Más que un tejido, un pedacito de cultura.
+</p>
+
+</header>
+
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#historia">Historia</a></li>
+<li><a href="#proceso">Proceso</a></li>
+<li><a href="#galeria">Galería</a></li>
+  <li><a href="#contacto">Contacto</a></li>
+        </ul>
+</ul>
+</nav>
+
+<section id="inicio">
+
+<h2>Bienvenido</h2>
+
+<p>
+El telar de cintura es una técnica artesanal ancestral utilizada para elaborar fajas y textiles tradicionales. Este proyecto busca preservar y difundir el conocimiento de esta importante manifestación cultural.
+</p>
+
+</section>
+
+<section id="historia">
+
+<h2>¿Qué es el Telar de Cintura?</h2>
+
+<div class="grid">
+
+<div>
+
+<p>
+El telar de cintura es una herramienta tradicional utilizada desde tiempos prehispánicos para crear tejidos con diseños únicos.
+</p>
+
+<br>
+
+<p>
+La tejedora controla la tensión de los hilos utilizando su cuerpo, logrando piezas llenas de identidad y significado cultural.
+</p>
+
+</div>
+
+<div>
+<img src="preparacion.jpg" alt="Preparación de hilos">
+</div>
+
+</div>
+
+<br>
+
+<h2>Materiales Utilizados</h2>
+
+<ul>
+<li>Hilos de colores.</li>
+<li>Estacas de madera.</li>
+<li>Lanzadera.</li>
+<li>Machete de tejido.</li>
+<li>Telar de cintura.</li>
+</ul>
+
+</section>
+
+<section id="proceso">
+
+<h2>Proceso de Elaboración</h2>
+
+<div class="paso">
+<div class="numero">1</div>
+<div>
+<h3>Preparación de materiales</h3>
+<p>Selección de hilos y herramientas necesarias.</p>
+</div>
+</div>
+
+<div class="paso">
+<div class="numero">2</div>
+<div>
+<h3>Medición de los hilos</h3>
+<p>Los hilos se acomodan y miden para formar la urdimbre.</p>
+</div>
+</div>
+
+<div class="paso">
+<div class="numero">3</div>
+<div>
+<h3>Montaje del telar</h3>
+<p>Se colocan los hilos y se ajusta la tensión.</p>
+</div>
+</div>
+
+<div class="paso">
+<div class="numero">4</div>
+<div>
+<h3>Tejido de la faja</h3>
+<p>Se realiza el tejido siguiendo el diseño elegido.</p>
+</div>
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galería del Proyecto</h2>
+
+<div class="galeria">
+
+<div class="tarjeta">
+<img src="hilos.jpg" alt="Hilos">
+<p>Materiales utilizados para la elaboración.</p>
+</div>
+
+<div class="tarjeta">
+<img src="herramientas.jpg" alt="Herramientas">
+<p>Herramientas tradicionales del telar.</p>
+</div>
+
+<div class="tarjeta">
+<img src="preparacion.jpg" alt="Preparación">
+<p>Preparación de la urdimbre.</p>
+</div>
+
+<div class="tarjeta">
+<img src="8m.jpg" alt="montaje">
+<p>Faja Terminada.</p>
+</div>
+</div>
+            </div>
+        </section>
+        
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div class="card">
+                <div class="datos-contacto">
+                    <div class="dato">
+                        <div class="dato-icono">📍</div>
+                        <strong>Ubicación</strong>
+                        <p>Enthavi, Estado de México</p>
+                    </div>
+                    <div class="dato">
+                        
+                        <strong>WhatsApp</strong>
+                                
+                        <p>+52 7228390559</p>
+                    </div>
+                    <div class="dato">
+                      
+                        <strong>Tik Tok</strong>
+                                
+                        <p>telar68</p>
+                    </div>
+                </div>
+                
+                <h3>Escríbenos</h3>
+                <form class="form-contacto" onsubmit="enviarFormulario(event)">
+                    <div>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div>
+                        <label for="email">Tik Tok :</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div>
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+</div>
+
+</section>
+
+<footer>
+
+<h3>TEJIENDO MIS RAÍCES</h3>
+
+<p>Más que un tejido, un pedacito de cultura.</p>
+
+</footer>
+
+</body>
+</html>
